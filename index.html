@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World Radio, Music & Podcasts</title>
+<link rel="manifest" href="manifest.json">
+<style>
+body{background:#0b0b0b;color:#fff;font-family:Arial;margin:0;padding:12px}
+h2{text-align:center}
+nav{display:flex;justify-content:center;flex-wrap:wrap}
+button{margin:5px;padding:8px 14px;border-radius:16px;border:none;background:#00ff99;font-weight:bold}
+.section{display:none}
+.item{background:#1a1a1a;margin:8px;padding:14px;border-radius:12px}
+small{color:#aaa}
+audio{width:100%;margin:10px}
+</style>
+</head>
+<body>
+
+<h2>🌍 World Radio, Music & Podcasts</h2>
+
+<nav>
+<button onclick="show('newsradio')">News Radio</button>
+<button onclick="show('music')">Music Radio</button>
+<button onclick="show('news')">News Pods</button>
+<button onclick="show('science')">Science</button>
+<button onclick="show('tech')">Tech</button>
+<button onclick="show('docs')">Docs</button>
+<button onclick="show('edu')">Education</button>
+<button onclick="show('india')">India</button>
+</nav>
+
+<audio id="player" controls playsinline></audio>
+
+<div id="newsradio" class="section">
+<h3>Live News Radio</h3>
+<div class="item" onclick="play('https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8')">AIR Hindi News <small>HI</small></div>
+<div class="item" onclick="play('https://stream.live.vc.bbcmedia.co.uk/bbc_world_service')">BBC World Service <small>EN</small></div>
+<div class="item" onclick="play('https://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm')">BBC Radio 4 <small>EN</small></div>
+<div class="item" onclick="play('https://npr-ice.streamguys1.com/live.mp3')">NPR News <small>EN</small></div>
+<div class="item" onclick="play('https://playerservices.streamtheworld.com/api/livestream-redirect/ABC_RN.mp3')">ABC Radio National <small>EN</small></div>
+</div>
+
+<div id="music" class="section">
+<h3>Music Radio (English)</h3>
+<div class="item" onclick="play('https://stream.radioparadise.com/mp3-128')">Radio Paradise</div>
+<div class="item" onclick="play('https://ice1.somafm.com/groovesalad-128-mp3')">SomaFM – Groove Salad</div>
+<div class="item" onclick="play('https://ice1.somafm.com/poptron-128-mp3')">SomaFM – PopTron</div>
+<div class="item" onclick="play('https://server1.chilltrax.com:9000/stream')">Chilltrax</div>
+<div class="item" onclick="play('https://stream.live.vc.bbcmedia.co.uk/bbc_radio_three')">BBC Radio 3</div>
+</div>
+
+<div id="news" class="section">
+<h3>News Podcasts</h3>
+<div class="item" onclick="play('https://podcasts.files.bbci.co.uk/p02nq0gn.mp3')">BBC Global News</div>
+<div class="item" onclick="play('https://podcasts.files.bbci.co.uk/p0dtczf0.mp3')">BBC Hindi Podcast</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/NPR9243275926.mp3')">NPR News Now</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/UPFIRST.mp3')">NPR Up First</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/REUTERSWORLDNEWS.mp3')">Reuters World News</div>
+</div>
+
+<div id="science" class="section">
+<h3>Science</h3>
+<div class="item" onclick="play('https://podcasts.files.bbci.co.uk/p02pc9zn.mp3')">BBC Science Focus</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/SCIENCEVS.mp3')">Science Vs</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/SHORTWAVE.mp3')">NPR Short Wave</div>
+<div class="item" onclick="play('https://feeds.nature.com/nature/podcast/mp3')">Nature Podcast</div>
+<div class="item" onclick="play('https://feeds.sciencefriday.com/scifri/mp3')">Science Friday</div>
+</div>
+
+<div id="tech" class="section">
+<h3>Technology</h3>
+<div class="item" onclick="play('https://traffic.megaphone.fm/VMP5705694063.mp3')">The Vergecast</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/AI-TODAY.mp3')">AI Today</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/CYBERWIRE.mp3')">CyberWire Daily</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/WIREDPODCAST.mp3')">Wired Podcast</div>
+</div>
+
+<div id="docs" class="section">
+<h3>Documentary</h3>
+<div class="item" onclick="play('https://traffic.megaphone.fm/RADIOLAB.mp3')">Radiolab</div>
+<div class="item" onclick="play('https://feeds.thisamericanlife.org/talpodcast.mp3')">This American Life</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/EMBEDDED.mp3')">NPR Embedded</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/OUTLOOKBBC.mp3')">BBC Outlook</div>
+</div>
+
+<div id="edu" class="section">
+<h3>Education</h3>
+<div class="item" onclick="play('https://traffic.megaphone.fm/PLANETMONEY.mp3')">Planet Money</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/HIDDENBRAIN.mp3')">Hidden Brain</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/PHILOSOPHIZETHIS.mp3')">Philosophize This</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/STUFFYOUSHOULDKNOW.mp3')">Stuff You Should Know</div>
+</div>
+
+<div id="india" class="section">
+<h3>India</h3>
+<div class="item" onclick="play('https://www.newsonair.gov.in/Radio/audio/spotlight.mp3')">AIR Spotlight (HI)</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/IE3THINGS.mp3')">Indian Express – 3 Things</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/THEHINDUINFOKUS.mp3')">The Hindu – In Focus</div>
+<div class="item" onclick="play('https://traffic.megaphone.fm/MINTBUSINESS.mp3')">Mint Business</div>
+</div>
+
+<script>
+const p=document.getElementById("player");
+function play(u){p.src=u;p.play().catch(()=>alert("Tap play"));}
+function show(id){
+document.querySelectorAll(".section").forEach(s=>s.style.display="none");
+document.getElementById(id).style.display="block";
+}
+show('newsradio');
+</script>
+
+</body>
+</html>
